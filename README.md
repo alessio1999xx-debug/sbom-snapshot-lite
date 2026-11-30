@@ -4,19 +4,11 @@ sbom-snapshot-lite lists the Python packages that are actually installed in the 
 
 Need npm packages from a `node_modules` folder, dpkg/rpm system packages, SPDX 2.3 output, or a diff between two snapshots? That is the full [SBOM Snapshot](https://py-forge.com/products/sbom-snapshot-installed-environment?utm_source=github&utm_medium=readme&utm_campaign=sbom-snapshot-lite) (one-time payment, yours to keep, no subscription). A table later in this README lists what lite does and what the paid tool adds. Or get every PyForge tool, current and future, with the [All-Access Pass](https://py-forge.com/pass?utm_source=github&utm_medium=readme&utm_campaign=sbom-snapshot-lite) ($99, one payment).
 
-- Optional `pip install`, or just download the one file. No dependencies, no network access.
+- Nothing to `pip install` yet (PyPI publishing is not live). Download the one file. No dependencies, no network access.
 - Uses `importlib.metadata` (the standard library), so the tool does not have to be installed into the environment it scans.
 - Package names in the SBOM are normalized the way PyPI / Package-URL expect (`Ruamel.Yaml` becomes `ruamel-yaml`).
-- After `pip install`, use `sbom-snapshot-lite` in place of `python3 sbom_snapshot_lite.py`.
 
 ## Install
-
-```bash
-pip install sbom-snapshot-lite
-sbom-snapshot-lite --help
-```
-
-Or download the single file (Python 3.8+, stdlib only, no extra packages):
 
 ```bash
 curl -fsSLO https://raw.githubusercontent.com/alessio1999xx-debug/sbom-snapshot-lite/main/sbom_snapshot_lite.py
