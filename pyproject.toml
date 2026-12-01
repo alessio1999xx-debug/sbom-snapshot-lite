@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sbom-snapshot-lite"
-version = "0.1.0"
+version = "0.1.1"
 description = "Snapshot installed Python packages to a CycloneDX 1.5 SBOM. Offline, standard library only."
 readme = "README.md"
 license = "MIT"
@@ -39,7 +39,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://py-forge.com/products/sbom-snapshot-installed-environment?utm_source=pypi&utm_medium=pypi&utm_campaign=sbom-snapshot-lite"
+Homepage = "https://py-forge.com/products/sbom-snapshot-installed-environment?utm_source=pypi&utm_medium=project_page&utm_campaign=sbom-snapshot-lite"
 Repository = "https://github.com/alessio1999xx-debug/sbom-snapshot-lite"
 
 [project.scripts]

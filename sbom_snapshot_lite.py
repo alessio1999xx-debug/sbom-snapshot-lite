@@ -2,6 +2,9 @@
 """sbom-snapshot-lite: CycloneDX 1.5 SBOM of the current Python environment.
 
 Offline, read-only, standard library only. Python 3.8+.
+
+Full version (npm/node_modules, dpkg/rpm, SPDX 2.3, snapshot diff):
+https://py-forge.com/products/sbom-snapshot-installed-environment?utm_source=github&utm_medium=cli&utm_campaign=sbom-snapshot-lite
 """
 from __future__ import annotations
 
@@ -18,7 +21,12 @@ try:
 except ImportError:  # pragma: no cover
     import importlib_metadata  # type: ignore
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
+
+PRO_URL = (
+    "https://py-forge.com/products/sbom-snapshot-installed-environment"
+    "?utm_source=github&utm_medium=cli&utm_campaign=sbom-snapshot-lite"
+)
 
 SPEC_VERSION = "1.5"
 TOOL_NAME = "sbom-snapshot-lite"
@@ -168,6 +176,8 @@ def build_parser() -> argparse.ArgumentParser:
             "Write a CycloneDX 1.5 JSON SBOM of the Python packages installed "
             "in the current environment. Offline, no extra packages."
         ),
+        epilog="Full version (npm/node_modules, dpkg/rpm, SPDX 2.3, --diff):\n" + PRO_URL,
+        formatter_class=argparse.RawDescriptionHelpFormatter,
     )
     p.add_argument("-V", "--version", action="version", version="sbom-snapshot-lite %s" % __version__)
     p.add_argument("-o", "--output", metavar="FILE", help="Write JSON to FILE instead of stdout")
